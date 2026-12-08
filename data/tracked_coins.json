@@ -496,17 +496,17 @@
     "coin_id": "skyai",
     "coin_id_confirmed": true,
     "score": 90,
-    "latest_score": 73,
+    "latest_score": 62,
     "entry_price": 0.082624,
     "first_seen_at": "2026-08-27T03:14:29.179062+00:00",
-    "repeat_count": 14,
+    "repeat_count": 15,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (59)",
+      "RSI اشباع خرید - احتیاط (86)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.9%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +37.5%)"
     ],
-    "latest_rsi": 59.5
+    "latest_rsi": 86.2
   },
   {
     "symbol": "SOON",
@@ -585,17 +585,17 @@
     "coin_id": "grass",
     "coin_id_confirmed": true,
     "score": 90,
-    "latest_score": 73,
+    "latest_score": 61,
     "entry_price": 0.349864,
     "first_seen_at": "2026-08-27T03:14:36.866596+00:00",
-    "repeat_count": 25,
+    "repeat_count": 26,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (69)",
+      "RSI در محدوده سالم صعودی (62)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.6%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.6%)"
     ],
-    "latest_rsi": 68.7
+    "latest_rsi": 62.3
   },
   {
     "symbol": "SHORT",
@@ -1992,17 +1992,18 @@
     "coin_id": "pons",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 61,
+    "latest_score": 82,
     "entry_price": 0.087211,
     "first_seen_at": "2026-08-27T03:16:48.738505+00:00",
-    "repeat_count": 31,
+    "repeat_count": 32,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (51)",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (83)",
       "هیستوگرام MACD مثبت",
-      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.9%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +16.9%)"
     ],
-    "latest_rsi": 50.5
+    "latest_rsi": 82.7
   },
   {
     "symbol": "UTYA",
@@ -2019,16 +2020,18 @@
     "coin_id": "ai-rig-complex",
     "coin_id_confirmed": true,
     "score": 73,
-    "latest_score": 53,
+    "latest_score": 82,
     "entry_price": 0.072468,
     "first_seen_at": "2026-08-27T03:16:51.316828+00:00",
-    "repeat_count": 12,
+    "repeat_count": 13,
     "latest_reasons": [
-      "مومنتوم صعودی ضعیف",
-      "RSI در محدوده سالم صعودی (51)",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.4%)"
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (95)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +26.7%)"
     ],
-    "latest_rsi": 51.0
+    "latest_rsi": 95.2
   },
   {
     "symbol": "BR",
@@ -5232,10 +5235,10 @@
     "coin_id_confirmed": true,
     "name": "Kaspa",
     "score": 82,
-    "latest_score": 73,
+    "latest_score": 50,
     "entry_price": 0.03456203,
     "first_seen_at": "2026-09-07T12:19:26.468376+00:00",
-    "repeat_count": 12,
+    "repeat_count": 13,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -5245,12 +5248,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (57)",
+      "RSI اشباع خرید - احتیاط (79)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +16.7%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +6.0%)"
     ],
     "entry_rsi": 83.3,
-    "latest_rsi": 56.7,
+    "latest_rsi": 78.6,
     "entry_alpha_vs_btc": 10.64
   },
   {
@@ -8133,10 +8136,10 @@
     "coin_id_confirmed": true,
     "name": "WINkLink",
     "score": 89,
-    "latest_score": 82,
+    "latest_score": 62,
     "entry_price": 5.454e-05,
     "first_seen_at": "2026-10-08T05:54:36.637474+00:00",
-    "repeat_count": 8,
+    "repeat_count": 9,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -8146,13 +8149,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "شکست مقاومت اخیر",
-      "RSI اشباع خرید - احتیاط (72)",
+      "RSI اشباع خرید - احتیاط (73)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.2%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.3%)"
     ],
     "entry_rsi": 79.4,
-    "latest_rsi": 71.9,
+    "latest_rsi": 73.1,
     "entry_alpha_vs_btc": 8.27
   },
   {
@@ -9906,10 +9908,10 @@
     "coin_id_confirmed": true,
     "name": "HeyElsa",
     "score": 62,
-    "latest_score": 50,
+    "latest_score": 62,
     "entry_price": 0.121626,
     "first_seen_at": "2026-11-29T16:53:31.232418+00:00",
-    "repeat_count": 2,
+    "repeat_count": 3,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "RSI اشباع خرید - احتیاط (72)",
@@ -9918,12 +9920,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI اشباع خرید - احتیاط (76)",
+      "RSI اشباع خرید - احتیاط (83)",
       "هیستوگرام MACD مثبت",
-      "عملکرد کمی بهتر از بیت‌کوین (آلفا +6.5%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +20.2%)"
     ],
     "entry_rsi": 72.3,
-    "latest_rsi": 76.0,
+    "latest_rsi": 82.9,
     "entry_alpha_vs_btc": 27.17
   },
   {
@@ -10151,7 +10153,7 @@
     "latest_score": 62,
     "entry_price": 0.183203,
     "first_seen_at": "2026-12-07T03:20:08.488247+00:00",
-    "repeat_count": 2,
+    "repeat_count": 3,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -10161,12 +10163,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI اشباع خرید - احتیاط (84)",
+      "RSI اشباع خرید - احتیاط (79)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +148.4%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +27.8%)"
     ],
     "entry_rsi": 91.6,
-    "latest_rsi": 84.5,
+    "latest_rsi": 78.9,
     "entry_alpha_vs_btc": 263.3
   },
   {
@@ -10194,5 +10196,59 @@
     "entry_rsi": 59.1,
     "latest_rsi": 59.1,
     "entry_alpha_vs_btc": 22.38
+  },
+  {
+    "symbol": "BLESS",
+    "coin_id": "bless-2",
+    "coin_id_confirmed": true,
+    "name": "Bless",
+    "score": 82,
+    "latest_score": 82,
+    "entry_price": 0.01853647,
+    "first_seen_at": "2026-12-08T04:57:01.596113+00:00",
+    "repeat_count": 1,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (86)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +22.8%)"
+    ],
+    "latest_reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (86)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +22.8%)"
+    ],
+    "entry_rsi": 86.2,
+    "latest_rsi": 86.2,
+    "entry_alpha_vs_btc": 22.83
+  },
+  {
+    "symbol": "XTEN",
+    "coin_id": "extended-2",
+    "coin_id_confirmed": true,
+    "name": "Extended",
+    "score": 62,
+    "latest_score": 62,
+    "entry_price": 0.111531,
+    "first_seen_at": "2026-12-08T04:57:01.596147+00:00",
+    "repeat_count": 1,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (73)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.0%)"
+    ],
+    "latest_reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI اشباع خرید - احتیاط (73)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.0%)"
+    ],
+    "entry_rsi": 72.5,
+    "latest_rsi": 72.5,
+    "entry_alpha_vs_btc": 12.02
   }
 ]
