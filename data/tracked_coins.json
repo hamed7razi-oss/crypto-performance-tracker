@@ -505,17 +505,16 @@
     "coin_id": "skyai",
     "coin_id_confirmed": true,
     "score": 90,
-    "latest_score": 62,
+    "latest_score": 65,
     "entry_price": 0.082624,
     "first_seen_at": "2026-08-27T03:14:29.179062+00:00",
-    "repeat_count": 18,
+    "repeat_count": 19,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI اشباع خرید - احتیاط (89)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +49.7%)"
+      "RSI در محدوده سالم صعودی (57)",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.0%)"
     ],
-    "latest_rsi": 88.6
+    "latest_rsi": 57.4
   },
   {
     "symbol": "SOON",
@@ -665,18 +664,17 @@
     "coin_id": "ape-and-pepe",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 93,
+    "latest_score": 73,
     "entry_price": 1.26e-06,
     "first_seen_at": "2026-08-27T03:14:43.239442+00:00",
-    "repeat_count": 15,
+    "repeat_count": 16,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (70)",
+      "RSI در محدوده سالم صعودی (63)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +16.2%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.6%)"
     ],
-    "latest_rsi": 69.8
+    "latest_rsi": 63.0
   },
   {
     "symbol": "MET",
@@ -1498,18 +1496,17 @@
     "coin_id": "edgex",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 82,
+    "latest_score": 61,
     "entry_price": 0.382451,
     "first_seen_at": "2026-08-27T03:16:02.321657+00:00",
-    "repeat_count": 18,
+    "repeat_count": 19,
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
-      "شکست مقاومت اخیر",
-      "RSI اشباع خرید - احتیاط (74)",
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (66)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.6%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +19.9%)"
     ],
-    "latest_rsi": 73.8
+    "latest_rsi": 65.7
   },
   {
     "symbol": "ARRR",
@@ -4903,10 +4900,10 @@
     "coin_id_confirmed": true,
     "name": "ZIGChain",
     "score": 82,
-    "latest_score": 73,
+    "latest_score": 56,
     "entry_price": 0.04852371,
     "first_seen_at": "2026-09-05T22:02:44.335651+00:00",
-    "repeat_count": 9,
+    "repeat_count": 10,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -4915,13 +4912,13 @@
       "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.1%)"
     ],
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (68)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.4%)"
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (57)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.3%)"
     ],
     "entry_rsi": 81.7,
-    "latest_rsi": 68.4,
+    "latest_rsi": 57.3,
     "entry_alpha_vs_btc": 10.09
   },
   {
@@ -6310,10 +6307,10 @@
     "coin_id_confirmed": true,
     "name": "DGrid AI",
     "score": 56,
-    "latest_score": 62,
+    "latest_score": 61,
     "entry_price": 0.763493,
     "first_seen_at": "2026-09-15T16:51:03.846670+00:00",
-    "repeat_count": 17,
+    "repeat_count": 18,
     "reasons": [
       "مومنتوم صعودی ضعیف",
       "RSI در محدوده سالم صعودی (61)",
@@ -6322,12 +6319,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI اشباع خرید - احتیاط (85)",
+      "RSI در محدوده سالم صعودی (57)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.3%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.4%)"
     ],
     "entry_rsi": 61.1,
-    "latest_rsi": 84.8,
+    "latest_rsi": 57.3,
     "entry_alpha_vs_btc": 2.4
   },
   {
@@ -10631,10 +10628,10 @@
     "coin_id_confirmed": true,
     "name": "Strategy Stretch Preferred (Ondo Tokenized)",
     "score": 76,
-    "latest_score": 76,
+    "latest_score": 58,
     "entry_price": 105.06,
     "first_seen_at": "2026-12-21T22:57:14.443088+00:00",
-    "repeat_count": 1,
+    "repeat_count": 2,
     "reasons": [
       "مومنتوم صعودی ضعیف",
       "شکست مقاومت اخیر",
@@ -10645,12 +10642,40 @@
     "latest_reasons": [
       "مومنتوم صعودی ضعیف",
       "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (60)",
-      "کراس صعودی MACD",
-      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.9%)"
+      "RSI اشباع خرید - احتیاط (71)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.0%)"
     ],
     "entry_rsi": 60.0,
-    "latest_rsi": 60.0,
+    "latest_rsi": 70.6,
     "entry_alpha_vs_btc": 5.94
+  },
+  {
+    "symbol": "RSOXS",
+    "coin_id": "direxion-daily-semiconductor-bear-3x-shares-etf-rstock",
+    "coin_id_confirmed": true,
+    "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
+    "score": 82,
+    "latest_score": 82,
+    "entry_price": 38.62,
+    "first_seen_at": "2026-12-22T21:23:48.273252+00:00",
+    "repeat_count": 1,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (76)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +18.6%)"
+    ],
+    "latest_reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (76)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +18.6%)"
+    ],
+    "entry_rsi": 76.5,
+    "latest_rsi": 76.5,
+    "entry_alpha_vs_btc": 18.62
   }
 ]
