@@ -2369,18 +2369,17 @@
     "coin_id": "acurast",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 88,
+    "latest_score": 73,
     "entry_price": 0.128464,
     "first_seen_at": "2026-08-27T03:17:19.791498+00:00",
-    "repeat_count": 14,
+    "repeat_count": 15,
     "latest_reasons": [
-      "مومنتوم صعودی ضعیف",
-      "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (67)",
-      "کراس صعودی MACD",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.4%)"
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (59)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.4%)"
     ],
-    "latest_rsi": 67.0
+    "latest_rsi": 58.7
   },
   {
     "symbol": "MAGMA",
@@ -3380,18 +3379,16 @@
     "coin_id": "cow-protocol",
     "coin_id_confirmed": true,
     "score": 83,
-    "latest_score": 93,
+    "latest_score": 53,
     "entry_price": 0.123385,
     "first_seen_at": "2026-08-31T17:33:30.248418+00:00",
-    "repeat_count": 7,
+    "repeat_count": 8,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "شکست مقاومت اخیر",
       "RSI در محدوده سالم صعودی (59)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.4%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.0%)"
     ],
-    "latest_rsi": 58.9
+    "latest_rsi": 58.6
   },
   {
     "symbol": "Q",
@@ -5825,10 +5822,10 @@
     "coin_id_confirmed": true,
     "name": "Genius",
     "score": 61,
-    "latest_score": 70,
+    "latest_score": 54,
     "entry_price": 0.307691,
     "first_seen_at": "2026-09-12T07:06:38.221956+00:00",
-    "repeat_count": 10,
+    "repeat_count": 11,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "RSI در محدوده سالم صعودی (50)",
@@ -5836,14 +5833,13 @@
       "عملکرد کمی بهتر از بیت‌کوین (آلفا +6.2%)"
     ],
     "latest_reasons": [
-      "مومنتوم صعودی ضعیف",
-      "شکست مقاومت اخیر",
-      "RSI اشباع خرید - احتیاط (90)",
+      "مومنتوم صعودی پیوسته",
+      "RSI در حال خروج از منطقه خنثی (46)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +13.7%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.3%)"
     ],
     "entry_rsi": 50.4,
-    "latest_rsi": 89.9,
+    "latest_rsi": 46.0,
     "entry_alpha_vs_btc": 6.16
   },
   {
@@ -10656,10 +10652,10 @@
     "coin_id_confirmed": true,
     "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
     "score": 82,
-    "latest_score": 82,
+    "latest_score": 62,
     "entry_price": 38.62,
     "first_seen_at": "2026-12-22T21:23:48.273252+00:00",
-    "repeat_count": 1,
+    "repeat_count": 2,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -10669,13 +10665,38 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "شکست مقاومت اخیر",
-      "RSI اشباع خرید - احتیاط (76)",
+      "RSI اشباع خرید - احتیاط (73)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +18.6%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.5%)"
     ],
     "entry_rsi": 76.5,
-    "latest_rsi": 76.5,
+    "latest_rsi": 73.1,
     "entry_alpha_vs_btc": 18.62
+  },
+  {
+    "symbol": "VR",
+    "coin_id": "victoria-vr",
+    "coin_id_confirmed": true,
+    "name": "Victoria VR",
+    "score": 73,
+    "latest_score": 73,
+    "entry_price": 0.00199461,
+    "first_seen_at": "2026-12-23T02:09:16.957549+00:00",
+    "repeat_count": 1,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (60)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.6%)"
+    ],
+    "latest_reasons": [
+      "مومنتوم صعودی پیوسته",
+      "RSI در محدوده سالم صعودی (60)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.6%)"
+    ],
+    "entry_rsi": 60.4,
+    "latest_rsi": 60.4,
+    "entry_alpha_vs_btc": 12.63
   }
 ]
