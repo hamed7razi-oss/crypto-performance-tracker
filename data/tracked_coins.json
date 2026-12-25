@@ -66,17 +66,17 @@
     "coin_id": "pump-fun",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 73,
+    "latest_score": 62,
     "entry_price": 0.00407938,
     "first_seen_at": "2026-08-27T03:13:55.504941+00:00",
-    "repeat_count": 12,
+    "repeat_count": 13,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (60)",
+      "RSI اشباع خرید - احتیاط (72)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +12.9%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.1%)"
     ],
-    "latest_rsi": 59.9
+    "latest_rsi": 72.0
   },
   {
     "symbol": "DOT",
@@ -1397,17 +1397,18 @@
     "coin_id": "superfarm",
     "coin_id_confirmed": true,
     "score": 100,
-    "latest_score": 66,
+    "latest_score": 82,
     "entry_price": 0.108324,
     "first_seen_at": "2026-08-27T03:15:54.821451+00:00",
-    "repeat_count": 15,
+    "repeat_count": 16,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در حال خروج از منطقه خنثی (48)",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (83)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.1%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +26.4%)"
     ],
-    "latest_rsi": 48.3
+    "latest_rsi": 82.9
   },
   {
     "symbol": "LDO",
@@ -1953,17 +1954,17 @@
     "coin_id": "meta-2-2",
     "coin_id_confirmed": true,
     "score": 85,
-    "latest_score": 80,
+    "latest_score": 73,
     "entry_price": 6.72,
     "first_seen_at": "2026-08-27T03:16:44.919805+00:00",
-    "repeat_count": 8,
+    "repeat_count": 9,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (53)",
-      "کراس صعودی MACD",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +19.5%)"
+      "RSI در محدوده سالم صعودی (67)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +25.1%)"
     ],
-    "latest_rsi": 53.3
+    "latest_rsi": 66.9
   },
   {
     "symbol": "OMI",
@@ -2005,18 +2006,17 @@
     "coin_id": "pons",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 82,
+    "latest_score": 68,
     "entry_price": 0.087211,
     "first_seen_at": "2026-08-27T03:16:48.738505+00:00",
-    "repeat_count": 37,
+    "repeat_count": 38,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
-      "RSI اشباع خرید - احتیاط (71)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.4%)"
+      "RSI در محدوده سالم صعودی (64)",
+      "هیستوگرام MACD مثبت"
     ],
-    "latest_rsi": 70.7
+    "latest_rsi": 64.4
   },
   {
     "symbol": "UTYA",
@@ -2593,17 +2593,18 @@
     "coin_id": "thorchain",
     "coin_id_confirmed": true,
     "score": 85,
-    "latest_score": 73,
+    "latest_score": 81,
     "entry_price": 0.570427,
     "first_seen_at": "2026-08-27T15:08:16.217655+00:00",
-    "repeat_count": 15,
+    "repeat_count": 16,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (58)",
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (69)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.4%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.1%)"
     ],
-    "latest_rsi": 57.6
+    "latest_rsi": 69.2
   },
   {
     "symbol": "XPIN",
@@ -2848,17 +2849,17 @@
     "coin_id": "ethgas-2",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 73,
+    "latest_score": 62,
     "entry_price": 0.02720015,
     "first_seen_at": "2026-08-28T14:17:21.306368+00:00",
-    "repeat_count": 3,
+    "repeat_count": 4,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (56)",
+      "RSI اشباع خرید - احتیاط (84)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.7%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +14.1%)"
     ],
-    "latest_rsi": 55.8
+    "latest_rsi": 83.6
   },
   {
     "symbol": "FT",
@@ -6030,10 +6031,10 @@
     "coin_id_confirmed": true,
     "name": "Catizen",
     "score": 70,
-    "latest_score": 70,
+    "latest_score": 82,
     "entry_price": 0.069729,
     "first_seen_at": "2026-09-13T11:41:00.838212+00:00",
-    "repeat_count": 1,
+    "repeat_count": 2,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -6046,10 +6047,10 @@
       "شکست مقاومت اخیر",
       "RSI اشباع خرید - احتیاط (80)",
       "هیستوگرام MACD مثبت",
-      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.4%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +20.0%)"
     ],
     "entry_rsi": 80.3,
-    "latest_rsi": 80.3,
+    "latest_rsi": 80.4,
     "entry_alpha_vs_btc": 7.43
   },
   {
@@ -6220,10 +6221,10 @@
     "coin_id_confirmed": true,
     "name": "Jito",
     "score": 61,
-    "latest_score": 93,
+    "latest_score": 70,
     "entry_price": 0.452764,
     "first_seen_at": "2026-09-15T04:44:59.324191+00:00",
-    "repeat_count": 14,
+    "repeat_count": 15,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "RSI در محدوده سالم صعودی (60)",
@@ -6233,12 +6234,12 @@
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (63)",
+      "RSI اشباع خرید - احتیاط (85)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +16.7%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +5.4%)"
     ],
     "entry_rsi": 60.2,
-    "latest_rsi": 63.5,
+    "latest_rsi": 85.4,
     "entry_alpha_vs_btc": 5.82
   },
   {
@@ -9141,10 +9142,10 @@
     "coin_id_confirmed": true,
     "name": "Official Trump",
     "score": 50,
-    "latest_score": 73,
+    "latest_score": 68,
     "entry_price": 1.73,
     "first_seen_at": "2026-11-02T05:51:27.943765+00:00",
-    "repeat_count": 2,
+    "repeat_count": 3,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "RSI اشباع خرید - احتیاط (79)",
@@ -9153,12 +9154,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (58)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.6%)"
+      "شکست مقاومت اخیر",
+      "RSI در محدوده سالم صعودی (60)",
+      "هیستوگرام MACD مثبت"
     ],
     "entry_rsi": 79.2,
-    "latest_rsi": 57.9,
+    "latest_rsi": 60.2,
     "entry_alpha_vs_btc": 7.9
   },
   {
@@ -10751,5 +10752,33 @@
     "entry_rsi": 69.9,
     "latest_rsi": 69.9,
     "entry_alpha_vs_btc": 31.35
+  },
+  {
+    "symbol": "KCS",
+    "coin_id": "kucoin-shares",
+    "coin_id_confirmed": true,
+    "name": "KuCoin",
+    "score": 70,
+    "latest_score": 70,
+    "entry_price": 2.76,
+    "first_seen_at": "2026-12-25T13:32:31.063023+00:00",
+    "repeat_count": 1,
+    "reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (79)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.8%)"
+    ],
+    "latest_reasons": [
+      "مومنتوم صعودی پیوسته",
+      "شکست مقاومت اخیر",
+      "RSI اشباع خرید - احتیاط (79)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.8%)"
+    ],
+    "entry_rsi": 79.5,
+    "latest_rsi": 79.5,
+    "entry_alpha_vs_btc": 2.82
   }
 ]
