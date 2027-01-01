@@ -301,15 +301,15 @@
     "latest_score": 69,
     "entry_price": 0.390808,
     "first_seen_at": "2026-08-27T03:14:13.861357+00:00",
-    "repeat_count": 23,
+    "repeat_count": 24,
     "latest_reasons": [
       "مومنتوم صعودی ضعیف",
       "شکست مقاومت اخیر",
       "RSI در محدوده سالم صعودی (68)",
       "هیستوگرام MACD مثبت",
-      "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.5%)"
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +7.5%)"
     ],
-    "latest_rsi": 67.7
+    "latest_rsi": 68.4
   },
   {
     "symbol": "BSV",
@@ -598,17 +598,17 @@
     "coin_id": "grass",
     "coin_id_confirmed": true,
     "score": 90,
-    "latest_score": 73,
+    "latest_score": 56,
     "entry_price": 0.349864,
     "first_seen_at": "2026-08-27T03:14:36.866596+00:00",
-    "repeat_count": 27,
+    "repeat_count": 28,
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (62)",
-      "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +16.1%)"
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (60)",
+      "کراس صعودی MACD",
+      "عملکرد کمی بهتر از بیت‌کوین (آلفا +4.5%)"
     ],
-    "latest_rsi": 61.5
+    "latest_rsi": 60.2
   },
   {
     "symbol": "SHORT",
@@ -1956,16 +1956,17 @@
     "coin_id": "meta-2-2",
     "coin_id_confirmed": true,
     "score": 85,
-    "latest_score": 58,
+    "latest_score": 73,
     "entry_price": 6.72,
     "first_seen_at": "2026-08-27T03:16:44.919805+00:00",
-    "repeat_count": 11,
+    "repeat_count": 12,
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در حال خروج از منطقه خنثی (49)",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +13.8%)"
+      "RSI در محدوده سالم صعودی (62)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +18.0%)"
     ],
-    "latest_rsi": 49.1
+    "latest_rsi": 62.2
   },
   {
     "symbol": "OMI",
@@ -2222,18 +2223,18 @@
     "coin_id": "qubic-network",
     "coin_id_confirmed": true,
     "score": 58,
-    "latest_score": 93,
+    "latest_score": 81,
     "entry_price": 4.24888e-07,
     "first_seen_at": "2026-08-27T03:17:06.852618+00:00",
-    "repeat_count": 10,
+    "repeat_count": 11,
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
+      "مومنتوم صعودی ضعیف",
       "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (64)",
+      "RSI در محدوده سالم صعودی (68)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.6%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +8.3%)"
     ],
-    "latest_rsi": 63.6
+    "latest_rsi": 68.2
   },
   {
     "symbol": "FUN",
@@ -2368,17 +2369,17 @@
     "coin_id": "acurast",
     "coin_id_confirmed": true,
     "score": 75,
-    "latest_score": 73,
+    "latest_score": 61,
     "entry_price": 0.128464,
     "first_seen_at": "2026-08-27T03:17:19.791498+00:00",
-    "repeat_count": 16,
+    "repeat_count": 17,
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (69)",
+      "مومنتوم صعودی ضعیف",
+      "RSI در محدوده سالم صعودی (62)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +22.1%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.0%)"
     ],
-    "latest_rsi": 69.0
+    "latest_rsi": 62.1
   },
   {
     "symbol": "MAGMA",
@@ -3380,17 +3381,17 @@
     "coin_id": "cow-protocol",
     "coin_id_confirmed": true,
     "score": 83,
-    "latest_score": 62,
+    "latest_score": 50,
     "entry_price": 0.123385,
     "first_seen_at": "2026-08-31T17:33:30.248418+00:00",
-    "repeat_count": 10,
+    "repeat_count": 11,
     "latest_reasons": [
-      "مومنتوم صعودی پیوسته",
-      "RSI اشباع خرید - احتیاط (91)",
+      "مومنتوم صعودی ضعیف",
+      "RSI اشباع خرید - احتیاط (75)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +10.9%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.9%)"
     ],
-    "latest_rsi": 90.6
+    "latest_rsi": 75.1
   },
   {
     "symbol": "Q",
@@ -6302,10 +6303,10 @@
     "coin_id_confirmed": true,
     "name": "DGrid AI",
     "score": 56,
-    "latest_score": 63,
+    "latest_score": 82,
     "entry_price": 0.763493,
     "first_seen_at": "2026-09-15T16:51:03.846670+00:00",
-    "repeat_count": 19,
+    "repeat_count": 20,
     "reasons": [
       "مومنتوم صعودی ضعیف",
       "RSI در محدوده سالم صعودی (61)",
@@ -6313,13 +6314,14 @@
       "عملکرد کمی بهتر از بیت‌کوین (آلفا +2.4%)"
     ],
     "latest_reasons": [
-      "مومنتوم صعودی ضعیف",
+      "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
-      "RSI در محدوده سالم صعودی (62)",
-      "کراس صعودی MACD"
+      "RSI اشباع خرید - احتیاط (75)",
+      "هیستوگرام MACD مثبت",
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +9.9%)"
     ],
     "entry_rsi": 61.1,
-    "latest_rsi": 62.3,
+    "latest_rsi": 75.0,
     "entry_alpha_vs_btc": 2.4
   },
   {
@@ -9169,10 +9171,10 @@
     "coin_id_confirmed": true,
     "name": "Ritual",
     "score": 89,
-    "latest_score": 73,
+    "latest_score": 62,
     "entry_price": 0.02767546,
     "first_seen_at": "2026-11-03T21:41:53.090739+00:00",
-    "repeat_count": 17,
+    "repeat_count": 18,
     "reasons": [
       "مومنتوم صعودی پیوسته",
       "شکست مقاومت اخیر",
@@ -9182,12 +9184,12 @@
     ],
     "latest_reasons": [
       "مومنتوم صعودی پیوسته",
-      "RSI در محدوده سالم صعودی (69)",
+      "RSI اشباع خرید - احتیاط (74)",
       "هیستوگرام MACD مثبت",
-      "عملکرد قوی‌تر از بیت‌کوین (آلفا +11.2%)"
+      "عملکرد قوی‌تر از بیت‌کوین (آلفا +25.4%)"
     ],
     "entry_rsi": 71.3,
-    "latest_rsi": 69.2,
+    "latest_rsi": 74.0,
     "entry_alpha_vs_btc": 42.95
   },
   {
